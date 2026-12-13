@@ -93,6 +93,20 @@
           "caution": "Do not treat directory matches as verified identity. Review the provider's privacy practices and applicable legal restrictions."
         },
         {
+          "id": "usersearch-com",
+          "name": "UserSearch",
+          "url": "https://usersearch.com/",
+          "description": "OSINT platform for researching usernames, email addresses and phone numbers across public sources and integrated premium data services in one workspace.",
+          "tags": [
+            "username-search",
+            "email-search",
+            "phone-search",
+            "identity-research"
+          ],
+          "bestFor": "Helping investigators review possible public account associations and related leads from a known identifier.",
+          "caution": "Some username searches work without an account; full access requires an account and premium data is paid. Corroborate associations independently, respect privacy and service terms, and do not use results to stalk or harass."
+        },
+        {
           "id": "whitepages-com",
           "name": "Whitepages",
           "url": "https://www.whitepages.com/people-search",
